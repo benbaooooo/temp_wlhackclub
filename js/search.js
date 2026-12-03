@@ -65,7 +65,7 @@ input.addEventListener("input", () => {
             let tags_list = data[ref]["tags"];
             let tags = "";
             for (let j = 0; j < tags_list.length; j++) {
-                tags += `<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${tags_list[j]["name"]}/${tags_list[j]["name"]}-${tags_list[j]["type"]}.svg" draggable="false" oncontextmenu="return false;" width="32" height="32">\n`;
+                tags += `<img src="https://unpkg.com/devicon@latest/icons/${tags_list[j]["name"]}/${tags_list[j]["name"]}-${tags_list[j]["type"]}.svg" draggable="false" oncontextmenu="return false;" width="32" height="32">\n`;
             }
             results_div.innerHTML += `
                 <div class="col-sm-4 mb-3">

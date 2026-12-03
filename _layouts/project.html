@@ -10,7 +10,7 @@ layout: default
   <div class="my-1">
     {% if page.tags %}
       {% for tag in page.tags %}
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/{{ tag }}/{{ tag }}-{% if site.data.devicons[tag] %}{{ site.data.devicons[tag] }}{% else %}{{ 'original' }}{% endif %}.svg" draggable="false" width="32" height="32">
+        <img src="https://unpkg.com/devicon@latest/icons/{{ tag }}/{{ tag }}-{% if site.data.devicons[tag] %}{{ site.data.devicons[tag] }}{% else %}{{ 'original' }}{% endif %}.svg" draggable="false" width="32" height="32">
       {% endfor %}
     {% endif %}
   </div>
